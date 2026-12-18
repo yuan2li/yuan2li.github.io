@@ -27,7 +27,7 @@ My research interests lie in the intersection of programming languages, software
 <span class='anchor' id='-news'></span>
 # 🔥 News
 
-- *2026.09.30*: &nbsp;🎉 **DatalogBench** released -- a benchmark for text-to-Datalog synthesis.
+- *2026.12.17*: &nbsp;🎉 Our work **DatalogBench** has been accepted by **ICLR 2027**.
 - *2025.04.02*: &nbsp;🎉 Our work on **SAST Evaluation** has been accepted by **FSE 2025**.
 - *2024.10.11*: &nbsp;🎉 I passed the **Mid-term Assessment** of my PhD dissertation research.
 
@@ -35,23 +35,24 @@ My research interests lie in the intersection of programming languages, software
 <span class='anchor' id='-publications'></span>
 # 📝 Publications
 
-- [**Arxiv'26**] DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis<br>
+- [**ICLR'27**] DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis<br>
   **Yuan Li**, Hanyun Jiang, Guowei Tian, Chengpeng Wang, Peisen Yao<br>
+  The 15th International Conference on Learning Representations, 2027<br>
   🔗 [[Paper]](https://arxiv.org/pdf/2609.37233) 💻 [[Code]](https://github.com/ZJU-PL/DatalogBench)
 
 - [**FSE'25**] Understanding Industry Perspectives of Static Application Security Testing (SAST) Evaluation<br>
   **Yuan Li**, Peisen Yao, Kan Yu, Chengpeng Wang, Yaoyang Ye, Song Li, Meng Luo, Yepang Liu, Kui Ren<br>
-  The ACM International Conference on the Foundations of Software Engineering (CORE-A<sup>*</sup>/CCF-A)<br>
+  The 33rd ACM International Conference on the Foundations of Software Engineering, 2025<br>
   🔗 [[Paper]](https://yuan2li.github.io/files/FSE25_SastEval.pdf) 📖 [[Codebook]](https://github.com/yuan2li/SastEval)
 
 - [**TITS'23**] Imbalanced Malware Family Classification Using Multimodal Fusion and Weight Self-Learning<br>
-  Shudong Li, **Yuan Li (Co-1st & 1st Student)**, Xiaobo Wu, Sattam Al Otaibi, Zhihong Tian<br>
-  IEEE Transactions on Intelligent Transportation Systems (JCR-Q1/CCF-B)<br>
+  Shudong Li, **Yuan Li**, Xiaobo Wu, Sattam Al Otaibi, Zhihong Tian<br>
+  IEEE Transactions on Intelligent Transportation Systems, 2023<br>
   🔗 [[Paper]](https://yuan2li.github.io/files/TITS23_MalFamilyClassifier.pdf) 💻 [[Code]](https://github.com/yuan2li/MalFamilyClassifier)
 
 - [**SMPT'21**] Malicious Mining Code Detection Based on Ensemble Learning in Cloud Computing Environment<br>
-  Shudong Li, **Yuan Li (Co-1st & 1st Student)**, Weihong Han, Xiaojiang Du, Mohsen Guizani, Zhihong Tian<br>
-  Simulation Modelling Practice and Theory (JCR-Q1)<br>
+  Shudong Li, **Yuan Li**, Weihong Han, Xiaojiang Du, Mohsen Guizani, Zhihong Tian<br>
+  Simulation Modelling Practice and Theory, 2021<br>
   🔗 [[Paper]](https://yuan2li.github.io/files/SMPT21_MalMiningDetector.pdf) 💻 [[Code]](https://github.com/yuan2li/MalMiningDetector)
 
 
