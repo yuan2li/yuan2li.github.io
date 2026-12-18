@@ -40,6 +40,11 @@ My research interests lie in the intersection of programming languages, software
   The 15th International Conference on Learning Representations, 2027<br>
   🔗 [[Paper]](https://arxiv.org/pdf/2609.37233) 💻 [[Code]](https://github.com/ZJU-PL/DatalogBench)
 
+- [**TSE'26**] Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization<br>
+  Weiqi Wang, Peisen Yao, Hanrui Zuo, **Yuan Li**, Hongfei Fu, Kui Ren<br>
+  IEEE Transactions on Software Engineering, 2026<br>
+  🔗 [[Paper]](https://arxiv.org/pdf/2606.16229) 💻 [[Code]](https://github.com/Harrywwq/para_omt)
+
 - [**FSE'25**] Understanding Industry Perspectives of Static Application Security Testing (SAST) Evaluation<br>
   **Yuan Li**, Peisen Yao, Kan Yu, Chengpeng Wang, Yaoyang Ye, Song Li, Meng Luo, Yepang Liu, Kui Ren<br>
   The 33rd ACM International Conference on the Foundations of Software Engineering, 2025<br>
@@ -77,9 +82,9 @@ My research interests lie in the intersection of programming languages, software
 <span class='anchor' id='-experiences'></span>
 # 🧑‍💻 Experiences
 
-- *2026.03-2027.03*, Software Systems Engineering Group at University College London (UCL), London, United Kingdom. 
-- *2022.06-2022.09*, Mac Threat Response Team at Trend Micro, Nanjing, China.
-- *2018.05-2018.12*, Information Security Technology Department at Cyberguard Technologies, Weihai, China.
+- *2026.03-2027.03*, Visiting Researcher, Software Systems Engineering Group at University College London (UCL), London, United Kingdom. 
+- *2022.06-2022.09*, Intern, Mac Threat Response Team at Trend Micro, Nanjing, China.
+- *2018.05-2018.12*, Intern, Information Security Technology Department at Cyberguard Technologies, Weihai, China.
 
 
 <span class='anchor' id='-honors-and-awards'></span>
