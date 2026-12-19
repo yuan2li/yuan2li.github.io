@@ -10,9 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-
-
-Hi, I'm Yuan Li, a PhD student in the [ZJU Programming Languages and Automated Reasoning Group](https://github.com/ZJU-PL) at Zhejiang University, advised by Prof. [Peisen Yao](https://rainoftime.github.io). Currently, I am a visiting researcher in the [Software Systems Engineering Group](https://www.ucl.ac.uk/engineering/computer-science/research/research-groups-and-centres/software-systems-engineering-group) at University College London (UCL), supervised by Prof. [He Ye](https://heye.me). 
+Hi, I'm Yuan Li, a final-year PhD student in the [ZJU Programming Languages and Automated Reasoning Group](https://github.com/ZJU-PL) at Zhejiang University, advised by [Dr. Peisen Yao](https://rainoftime.github.io). Currently, I am a visiting researcher in the [Software Systems Engineering Group](https://www.ucl.ac.uk/engineering/computer-science/research/research-groups-and-centres/software-systems-engineering-group) at University College London (UCL), supervised by [Dr. He Ye](https://heye.me). 
 
 My research interests lie in the intersection of programming languages, software engineering, cybersecurity, and artificial intelligence, particularly the **evaluation** and **optimization** of **static analysis** techniques. 
 
